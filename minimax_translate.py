@@ -4,7 +4,7 @@ CONFIG = '/home/blablom/.openclaw/openclaw.json'
 # OpenClaw no longer keeps API keys in openclaw.json (auth moved into its own
 # store), so the config branch below is effectively dead. The key lives here.
 SECRETS_ENV = os.path.expanduser('~/.config/openclaw/secrets.env')
-MODEL = 'MiniMax-M2.5'
+MODEL = 'MiniMax-M3'   # M2.5 until 2026-12-31; MiniMax ends M2.x on the plan 2027-01-15
 
 def _key_from_secrets_env(path):
     try:
